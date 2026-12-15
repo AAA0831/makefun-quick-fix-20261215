@@ -1,0 +1,3 @@
+# Quick Fix, Three Days Later
+[![competition](https://make.fun/badges/competition/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3) [![rank](https://make.fun/badges/rank/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/AAA0831/makefun-quick-fix-20261215.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3) [![reward](https://make.fun/badges/reward/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+Entry for https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3 — main.py writes the line to /output/entry.txt.
